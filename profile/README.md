@@ -26,7 +26,7 @@ support alongside English.
 
 ## Join OKTAN
 
-[Website](https://oktanhq.com) · [Join the waitlist](https://oktanhq.com) ·
+[Website and waitlist](https://oktanhq.com) ·
 [About](https://oktanhq.com/about) · [Help centre](https://oktanhq.com/help) ·
 [Instagram](https://instagram.com/oktanhq) ·
 [TikTok](https://tiktok.com/@oktanhq)
